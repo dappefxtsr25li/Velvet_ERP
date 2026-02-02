@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* --- CUSTOM CSS VELVET THEME --- */
+
+/* 1. Background Texture (Kesan Premium) */
+body {
+    background-color: #fff1f2; /* Warna velvet-50 */
+    background-image: radial-gradient(at 40% 20%, rgba(255, 228, 230, 0.5) 0px, transparent 50%),
+                      radial-gradient(at 80% 0%, rgba(253, 164, 175, 0.3) 0px, transparent 50%),
+                      radial-gradient(at 0% 50%, rgba(255, 241, 242, 0.5) 0px, transparent 50%);
+    background-attachment: fixed; /* Agar background tetap saat discroll */
+}
+
+/* 2. Kursor Kustom Interaktif */
+/* Menyembunyikan kursor asli dan menggantinya dengan lingkaran stylish */
+* {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%23be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3" fill="%23be123c"></circle></svg>') 12 12, auto !important;
+}
+
+/* Efek saat kursor di atas link/tombol */
+a:hover, button:hover, .cursor-pointer:hover {
+     cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="%23be123c" bg="%23be123c" opacity="0.5"><circle cx="12" cy="12" r="12"></circle></svg>') 16 16, pointer !important;
+}
+
+/* 3. Scrollbar Stylish */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #fff1f2;
+}
+::-webkit-scrollbar-thumb {
+    background: #9f1239; /* velvet-800 */
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #be123c; /* velvet-700 */
+}
